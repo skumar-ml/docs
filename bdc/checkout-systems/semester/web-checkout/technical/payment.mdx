@@ -58,9 +58,7 @@ The User clicking **"Pay Now"**, triggers the `initializeStripePayment()` from t
   2. If credit is `0` or invalid → returns `false &` 
 
      modal is skipped
-  3. If credit exists → displays `#bergen-credits-modal` and p
-
-     opulates values via `updateCreditData()`
+  3. If credit exists → displays `#bergen-credits-modal` and populates values via `updateCreditData()`
   4. User selects:
      - Apply → `true`
      - Skip → `false`
@@ -129,7 +127,7 @@ This API endpoint is used for normal class registration OR Pre-registration (e.g
 
 #### 2. Pre-Registration Checkout with any Bundle or Briefs (`checkoutUrlForUpsellProgram`)
 
-- This API endpoint is used for Pre-regstration with the bundled Program or briefs
+- This API endpoint is used for Pre-registration with the bundled Program or briefs
 - Pre-registration will be finalised once the bundle purchase or a brief payment has been made.
 - **_We are using this API on the portal purchase as well._**
 
@@ -146,7 +144,7 @@ Regardless of which API is used, the return signature is:
 > There are additional fields for **Pre-registration** purchases [(discussed here)](/bdc/checkout-systems/semester/pre-reg-system):
 >
 > - `paymentId` – **Pre-registration** payment identifier,
-> - `isBundleProgram` – Boolean flag, We mantain flag for the **pre-registration**, If it's true
+> - `isBundleProgram` – Boolean flag, We maintain a flag for the **pre-registration**, If it's true
 
 ### Redirect to Stripe
 

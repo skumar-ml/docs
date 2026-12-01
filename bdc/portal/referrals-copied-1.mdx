@@ -103,7 +103,7 @@ _Joined when read:_ `getReferralData` joins `referral_details` to `members` (gue
   - If email was already referred by the same referrer `memberId` → reject; show **"Member already referred"**.
   - If email exists but is not linked to any `familyId` → use that record as the **guest**.
   - If email does not exist → create a **new guest parent** in `members` (source: referral); use new ObjectId as `guestId`.
-  - Find refererr's `familyId` and their coupon. If no coupon → reject; show **"Coupon not found"**.
+  - Find referrer's `familyId` and their coupon. If no coupon → reject; show **"Coupon not found"**.
   - Store the referral in `referral_details` (not yet purchased; mark email sent).
 - **On success:** Hide form, show success message, call `loadReferralData()` again.
 
